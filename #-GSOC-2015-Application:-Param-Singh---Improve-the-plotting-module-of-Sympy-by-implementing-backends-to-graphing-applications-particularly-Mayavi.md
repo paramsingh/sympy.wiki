@@ -1,5 +1,3 @@
-# GSOC 2015 Application: Param Singh - Improve the plotting module of Sympy by implementing backends to graphing applications particularly Mayavi
-
 # About Me
 
 ## Personal Details
