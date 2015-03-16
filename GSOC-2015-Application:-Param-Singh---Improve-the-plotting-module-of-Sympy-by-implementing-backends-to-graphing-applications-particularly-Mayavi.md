@@ -15,7 +15,7 @@
 
 My development environment is really simple when it comes to explaining it. I
 have a Macbook Air (early 2014 13" inch) on which I have OS X 10.10 Yosemite and
-Ubuntu 14.10 installed. I used to use Sublime Text 2 as my primary text editor
+Ubuntu 14.10 installed. I plan to begin using KDE with Plasma 2 as soon as Kubuntu 15.04 is released. I used to use Sublime Text 2 as my primary text editor
 but because it wasn't FOSS and the development seemed a bit too slow to me, I
 have switched to Github's Atom text editor.
 
