@@ -12,7 +12,7 @@
 * IRC: not_on_fp
 * Bio: I'm a freshman at the National Institute of Technology, Hamirpur where I'm currently pursuing an integrated masters in Computer Science and Engineering. I have always been interested in Computer Science and Math
 
-## Details regarding Programming experience and Development Environment
+## Development Environment and Programming Experience
 
 
 My development environment is really simple when it comes to explaining it. I
