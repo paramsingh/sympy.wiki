@@ -29,6 +29,8 @@ little bit of web development.
 
 I've also been learning a little bit of Haskell over the last few weeks because dipping my feet into purely functional languages seemed like the logical step after liking Python's functional features so much. I also try to participate in competitive coding competitions online as much as possible, especially on [Codechef](http://www.codechef.com/users/paramsingh).
 
-I've been using git for some time now (I made my github account in 2012) and I feel comfortable using it, even though it's hard to say that I know git because of so many extensive features that the software has.
+I've been using git for some time now (I made my github account in 2012) and I feel comfortable using it, even though it's hard to say that I know git completely because of so many extensive features that the software has.
+
+
 
 
