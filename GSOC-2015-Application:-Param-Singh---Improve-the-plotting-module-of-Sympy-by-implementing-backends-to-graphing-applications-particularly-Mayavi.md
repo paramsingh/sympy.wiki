@@ -6,23 +6,29 @@
 * Name: Param Singh
 * College: National Institute of Technology, Hamirpur, India
 * Year: Freshman
+* Major: Computer Science and Engineering
 * E-mail: paramsingh258[at]gmail[dot]com
 * Github: http://github.com/paramsingh
 * IRC: not_on_fp
+* Bio: I'm a freshman at the National Institute of Technology, Hamirpur where I'm currently pursuing an integrated masters in Computer Science and Engineering. I have always been interested in Computer Science and Math
 
-## Development Environment
+## Development Environment 
 
 
 My development environment is really simple when it comes to explaining it. I
 have a Macbook Air (early 2014 13" inch) on which I have OS X 10.10 Yosemite and
 Ubuntu 14.10 installed. I plan to begin using KDE with Plasma 2 as soon as Kubuntu 15.04 is released. I used to use Sublime Text 2 as my primary text editor
 but because it wasn't FOSS and the development seemed a bit too slow to me, I
-have switched to Github's Atom text editor.
+have switched to Github's [Atom](https://atom.io) text editor.
 
 I've been using Python for about an year now and I feel that I'm comfortable
-in it to a satisfiable extent. My favourite feature of Python has to be its
-functional features. The uses of map, reduce and filter, the presence of
-higher order functions were all attractions that caused me to learn Python.
-I also learned a little bit of Django to get familiar with making relatively bigger
+in it to a satisfiable extent. My favorite feature of Python has to be its assimilation
+of features from function programming languages while keeping a good OOP implementation in place. The uses of map, reduce and filter, the presence of higher order functions were all attractions that caused me to learn Python. I also learned a little bit of Django to get familiar with making relatively bigger
 projects in Python, so that I could learn about code organization along with a
 little bit of web development.
+
+I've also been learning a little bit of Haskell over the last few weeks because dipping my feet into purely functional languages seemed like the logical step after liking Python's functional features so much. I also try to participate in competitive coding competitions online as much as possible, especially on [Codechef](http://www.codechef.com/users/paramsingh).
+
+I've been using git for some time now (I made my github account in 2012) and I feel comfortable using it, even though it's hard to say that I know git because of so many extensive features that the software has.
+
+
