@@ -33,9 +33,9 @@ I've been using git for some time now (I made my github account in 2012) and I f
 
 # Contributions to Sympy
 
-* \#8989: [Added units like Hz, Pa and J to the mks unitsystem](https://github.com/sympy/sympy/pull/8989)
+* \#8989: [Added units like Hz, Pa and J to the mks unitsystem](https://github.com/sympy/sympy/pull/8989) (merged)
 
-* \#9026: [Add support for parsing `=` and `==` in parse_expr](https://github.com/sympy/sympy/pull/9026)
+* \#9026: [Add support for parsing `=` and `==` in parse_expr](https://github.com/sympy/sympy/pull/9026) (under review)
 
 # The proposal
 
