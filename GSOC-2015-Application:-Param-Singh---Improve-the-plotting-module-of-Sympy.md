@@ -53,3 +53,13 @@ Sympy Gamma's plotting is based on d3.js and it would be useful if one could act
 
 The third part of my proposal is to improve the interaction between Sympy Gamma and Sympy when it comes to plotting. Currently Sympy Gamma supports only a subset of all functionality that Sympy provides, mostly because matplotlib has not moved to the browser yet, and Sympy Gamma doesn't make any calls to Sympy for plotting, using their own backend. My task would be to modify Gamma so that it uses the aforementioned d3.js backend that I'll write for Sympy, hence adding lots of functionality (like multivariate equations etc.)
 
+## Details
+
+## Why?
+
+In my opinion, plotting is one of the most integral parts of any computer algebra system. Sympy's plotting system is really extensible and this can be used to our advantage a lot more than it is now.
+A better 3D plotting backend is a feature that has been discussed a lot [1] and needs to be implemented.
+
+
+
+
