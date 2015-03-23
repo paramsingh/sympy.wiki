@@ -60,15 +60,12 @@ The third part of my proposal is to improve the interaction between Sympy Gamma 
 In my opinion, plotting is one of the most integral parts of any computer algebra system. Sympy's plotting system is really extensible and this can be used to our advantage a lot more than it is now.
 A better 3D plotting backend is a feature that has been discussed a lot [1][2] and needs to be implemented.
 
-Addition of d3.js as a backend has also been discussed and worked on earlier by the community [3][4]. This is also an important feature, in my opinion, because it allows us to improve two things (Sympy and SympyGamma) in one go. SympyGamma is a product which faces the end users and we should try to improve it as much as possible.
+Addition of d3.js as a backend has also been discussed and worked on earlier by the community [3][4][5]. This is also an important feature, in my opinion, because it allows us to improve two things (Sympy and SympyGamma) in one go. SympyGamma is a product which faces the end users and we should try to improve it as much as possible.
 
 
 # References
 
 1. [Stack Overflow](https://stackoverflow.com/questions/29078420/sympy-lambdify-get-3d-plot-for-2d-equation-in-mayavi)
 2. [Stack Overflow - Using sympy with Mayavi](https://stackoverflow.com/questions/20556559/using-sympy-with-mayavi)
-
-
-
-
-
+3. [Future of Plotting in Sympy-Live and Gamma](https://groups.google.com/d/topic/sympy/d9CyoWoYtOw/discussion)
+4. [SymPy plots with D3.js in IPython](http://blog.krastanov.org/2013/05/14/sympy-plots-with-d3-in-ipyhton/) - [Relevant Pull Request](https://github.com/sympy/sympy/pull/2120)
