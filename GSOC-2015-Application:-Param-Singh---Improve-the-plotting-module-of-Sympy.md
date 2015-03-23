@@ -31,6 +31,8 @@ I've also been learning a little bit of Haskell over the last few weeks because 
 
 I've been using git for some time now (I made my github account in 2012) and I feel comfortable using it, even though it's hard to say that I know git completely because of so many extensive features that the software has.
 
+# Contributions to Sympy
 
+* \#8989: [Added units like Hz, Pa and J to the mks unitsystem](https://github.com/sympy/sympy/pull/8989)
 
-
+* \#9026: [Add support for parsing `=` and `==` in parse_expr](https://github.com/sympy/sympy/pull/9026)
