@@ -71,23 +71,27 @@ My semester ends on the 19th of May, 2015 and after that I will be free to work 
   I have been reading the Sympy code for some time now, however I will need to put some time into getting familiar with the plotting module which I expect to do in this time.
 
 ### Week 2
-* Get familiar with Mayavi and its API: This will involve looking at source code of how Mayavi works with Numpy and Scipy in order to find the best way to use it with Sympy. 
+
+* Read source code of how Mayavi works with Numpy and Scipy in order to get familiar with the Mayavi API [5]
 * Make design decisions after discussions with mentor as to how the backend should be implemented exactly
 * Begin writing code for the Mayavi backend
 
 ### Weeks 3 - 4
 * Spend the third week writing the Mayavi backend and squashing bugs.
-* Reading Sympy Gamma's work on d3.js and decide how much code is reusable and to what extent
+* Read Sympy Gamma's work on d3.js and decide how much code is portable and to what extent [6]
 
-I expect to have sent a pull request implementing the Mayavi backend with suitable documentation and tests by the end of week 4.
+I expect to have sent a pull request implementing the Mayavi backend by the end of week 4.
 
 ### Week 5
 * Squash bugs and fix performance issues in Mayavi backend, as needed.
 * Begin working on d3.js backend in IPython
 
+### Weeks 6-7
+* Complete the d3.js backend for IPython by the end of week 6 and send a PR
+* Get familiar with the sympy-live codebase 
+* Begin work on making 
 
-### Week 6
-* 
+### Weeks 9-10
 
 ## Details
 
