@@ -51,14 +51,23 @@ Sympy has a plotting module that is extensible because of the way it's been desi
 
 Sympy Gamma's plotting is based on d3.js and it would be useful if one could actually use d3.js for sympy plots right from IPython. Another major part of my proposal is adding this functionality because this would allow for better graphs, while also allowing us to integrate Sympy Gamma's plotting functionality with core Sympy's plotting. 
 
-The third part of my proposal is to improve the interaction between Sympy Gamma and Sympy when it comes to plotting. Currently Sympy Gamma supports only a subset of all functionality that Sympy provides, mostly because matplotlib has not moved to the browser yet, and Sympy Gamma doesn't make any calls to Sympy for plotting, using their own backend. My task would be to modify Gamma so that it uses the aforementioned d3.js backend that I'll write for Sympy, hence adding lots of functionality (like multivariate equations etc.)
+The third part of my proposal is to improve the interaction between Sympy Gamma and Sympy when it comes to plotting. Currently Sympy Gamma supports only a subset of all functionality that Sympy provides, mostly because matplotlib has not moved to the browser yet, and Sympy Gamma doesn't make any calls to Sympy for plotting, using their own logic instead. My task would be to modify Gamma so that it uses the aforementioned d3.js backend that I'll write for Sympy, hence adding lots of functionality (like multivariate equations etc.)
 
 ## Details
 
 ## Why?
 
 In my opinion, plotting is one of the most integral parts of any computer algebra system. Sympy's plotting system is really extensible and this can be used to our advantage a lot more than it is now.
-A better 3D plotting backend is a feature that has been discussed a lot [1] and needs to be implemented.
+A better 3D plotting backend is a feature that has been discussed a lot [1][2] and needs to be implemented.
+
+Addition of d3.js as a backend has also been discussed and worked on earlier by the community [3][4]. This is also an important feature, in my opinion, because it allows us to improve two things (Sympy and SympyGamma) in one go. SympyGamma is a product which faces the end users and we should try to improve it as much as possible.
+
+
+# References
+
+1. [Stack Overflow](https://stackoverflow.com/questions/29078420/sympy-lambdify-get-3d-plot-for-2d-equation-in-mayavi)
+2. [Stack Overflow - Using sympy with Mayavi](https://stackoverflow.com/questions/20556559/using-sympy-with-mayavi)
+
 
 
 
