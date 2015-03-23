@@ -64,13 +64,15 @@ Addition of d3.js as a backend has also been discussed and worked on earlier by 
 ## Timeline
 
 My semester ends on the 19th of May, 2015 and after that I will be free to work on this project for the entire summer (until the first week of August when the next semester starts). I don't have any significant plans for the summer that could interfere with the project. I'll have no problems giving the 40 hours a week to the project expected, throughout the summer. The timeline that I expect the project to follow is:
-### April's last few weeks
+### Week 1
 * Community bonding
 * Get familiar with the codebase, especially the plotting module.
   I have been reading the Sympy code for some time now, however I will need to put some time into getting familiar with the plotting module which I expect to do in this time.
 
-### Week 1
-* Get familiar with Mayavi and its API 
+### Week 2
+* Get familiar with Mayavi and its API: This will involve looking at source code of how Mayavi works with Numpy and Scipy in order to find the best way to use it with Sympy. 
+* Begin writing a basic outline o
+
 
 
 ## Details
