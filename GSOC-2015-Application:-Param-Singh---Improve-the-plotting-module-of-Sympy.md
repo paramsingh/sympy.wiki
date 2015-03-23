@@ -37,7 +37,13 @@ I've been using git for some time now (I made my github account in 2012) and I f
 
 * \#9026: [Add support for parsing `=` and `==` in parse_expr](https://github.com/sympy/sympy/pull/9026) (under review)
 
-# The proposal
+# The Proposal
+
+## Brief Overview
+
+_Implement a Mayavi and d3.js backend for the plotting module and then make Sympy Gamma use the d3.js module_
+
+Sympy's plotting module currently only supports matplotlib as a backend. While matplotlib is a pretty good backend for general use, it has certain limitations like subpar 3D plots and little integration with the browser. Hence, I would like to add support for Mayavi and d3.js by implementing their respective backends in Sympy over the summer. Implementing a d3.js backend would also allow me to make Sympy Gamma's plotting use Sympy proper's plotting instead of doing their own thing independently.
 
 Sympy has a plotting module that is extensible because of the way it's been designed. My proposal is to add support for a wider variety of backends to the plotting module, especially Mayavi and d3.js. Currently matplotlib is the only one implemented however it is not the best when it comes to 3D plotting. Mayavi is ahead in terms of performance and the plots created by Mayavi are better too. 
 
