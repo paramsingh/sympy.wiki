@@ -10,7 +10,7 @@
 * E-mail: paramsingh258[at]gmail[dot]com
 * Github: http://github.com/paramsingh
 * IRC: not_on_fp
-* Bio: I'm a freshman at the National Institute of Technology, Hamirpur where I'm currently pursuing an integrated masters in Computer Science and Engineering. I have always been interested in Computer Science and Math
+* Bio: I'm a freshman at the National Institute of Technology, Hamirpur where I'm currently pursuing an integrated masters in Computer Science and Engineering. I'm from Lucknow, Uttar Pradesh. I've always been interested in Computer Science and Programming.
 
 ## Development Environment and Programming Experience
 
