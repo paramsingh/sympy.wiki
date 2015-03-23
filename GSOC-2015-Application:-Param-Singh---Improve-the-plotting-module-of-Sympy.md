@@ -27,7 +27,7 @@ of features from function programming languages while keeping a good OOP impleme
 projects in Python, so that I could learn about code organization along with a
 little bit of web development.
 
-I've also been learning a little bit of Haskell over the last few weeks because dipping my feet into purely functional languages seemed like the logical step after liking Python's functional features so much. I also try to participate in competitive coding competitions online as much as possible, especially on [Codechef](http://www.codechef.com/users/paramsingh).
+I've also been learning a little bit of Haskell over the last few weeks because dipping my feet into purely functional languages seemed like the logical step after liking Python's functional features so much. I also participate in competitive coding competitions online as much as possible, especially on [Codechef](http://www.codechef.com/users/paramsingh).
 
 I've been using git for some time now (I made my github account in 2012) and I feel comfortable using it, even though it's hard to say that I know git completely because of so many extensive features that the software has.
 
@@ -36,3 +36,12 @@ I've been using git for some time now (I made my github account in 2012) and I f
 * \#8989: [Added units like Hz, Pa and J to the mks unitsystem](https://github.com/sympy/sympy/pull/8989)
 
 * \#9026: [Add support for parsing `=` and `==` in parse_expr](https://github.com/sympy/sympy/pull/9026)
+
+# The proposal
+
+Sympy has a plotting module that is extensible because of the way it's been designed. My proposal is to add support for a wider variety of backends to the plotting module, especially Mayavi and d3.js. Currently matplotlib is the only one implemented however it is not the best when it comes to 3D plotting. Mayavi is ahead in terms of performance and the plots created by Mayavi are better too. 
+
+Sympy Gamma's plotting is based on d3.js and it would be useful if one could actually use d3.js for sympy plots right from IPython. Another major part of my proposal is adding this functionality because this would allow for better graphs, while also allowing us to integrate Sympy Gamma's plotting functionality with core Sympy's plotting. 
+
+The third part of my proposal is to improve the interaction between Sympy Gamma and Sympy when it comes to plotting. Currently Sympy Gamma supports only a subset of all functionality that Sympy provides, mostly because matplotlib has not moved to the browser yet, and Sympy Gamma doesn't make any calls to Sympy for plotting, using their own backend. My task would be to modify Gamma so that it uses the aforementioned d3.js backend that I'll write for Sympy, hence adding lots of functionality (like multivariate equations etc.)
+
