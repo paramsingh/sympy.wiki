@@ -2,7 +2,6 @@
 
 ## Personal Details
 
-
 * Name: Param Singh
 * College: National Institute of Technology, Hamirpur, India
 * Year: Freshman
@@ -88,10 +87,16 @@ I expect to have sent a pull request implementing the Mayavi backend by the end 
 
 ### Weeks 6-7
 * Complete the d3.js backend for IPython by the end of week 6 and send a PR
-* Get familiar with the sympy-live codebase 
-* Begin work on making 
+* Work on making d3.js work with sympy-live
 
-### Weeks 9-10
+### Weeks 8-9
+* Send a pull request to sympy-live with code that makes use of the d3.js backend
+* Begin working on the sympy-gamma codebase, making it work with the new backend.
+
+## Weeks 10 onwards
+* Complete work on sympy-gamma by the end of the 10th week
+* Spend the rest of the summer time period, fixing bugs and writing extensive documentation
+
 
 ## Details
 
