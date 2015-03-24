@@ -94,7 +94,7 @@ I expect to have sent a pull request implementing the Mayavi backend by the end 
 * Send a pull request to sympy-live with code that makes use of the d3.js backend
 * Begin working on the sympy-gamma codebase, making it work with the new backend.
 
-## Weeks 10 onwards
+### Week 10 onwards
 * Complete work on sympy-gamma by the end of the 10th week
 * Spend the rest of the summer time period, fixing bugs and writing extensive documentation
 
