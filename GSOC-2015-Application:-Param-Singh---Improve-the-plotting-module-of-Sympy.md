@@ -104,7 +104,9 @@ I expect to have sent a pull request implementing the Mayavi backend by the end 
 
 
 # References
+
 TO DO
+
 1. [Stack Overflow](https://stackoverflow.com/questions/29078420/sympy-lambdify-get-3d-plot-for-2d-equation-in-mayavi)
 2. [Stack Overflow - Using sympy with Mayavi](https://stackoverflow.com/questions/20556559/using-sympy-with-mayavi)
 3. [Future of Plotting in Sympy-Live and Gamma](https://groups.google.com/d/topic/sympy/d9CyoWoYtOw/discussion)
